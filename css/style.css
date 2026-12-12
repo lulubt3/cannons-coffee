@@ -38,7 +38,7 @@ body {
 }
 
 header {
-    background-color: var(--catalina);
+  background-color: var(--catalina);
   border-bottom: 0.25rem solid var(--sunglow);
   text-align: center;
   display: flex;
@@ -101,7 +101,7 @@ h3 {
   color: var(--white);
   border-radius: 10px;
   text-decoration: none;
-  padding: .5rem;
+  padding: 0.5rem;
   text-transform: uppercase;
 }
 
@@ -110,63 +110,63 @@ h3 {
   color: var(--white);
   border-radius: 10px;
   text-decoration: none;
-  padding: .5rem;
+  padding: 0.5rem;
   text-transform: uppercase;
 }
 
 .hero {
-    background-color: var(--white);
-    display: flex;
-    flex-flow: column wrap;
-    justify-content: center;
-    align-items: center;
-    padding: 1rem;
-    /* padding-top: 2rem; */
+  background-color: var(--white);
+  display: flex;
+  flex-flow: column wrap;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  /* padding-top: 2rem; */
 }
 
 .hero-img {
-    max-width: 80%;
+  max-width: 80%;
 }
 
 .hero-content {
-    max-width: 80%;
-    justify-content: center;
-    padding: 1rem;
+  max-width: 80%;
+  justify-content: center;
+  padding: 1rem;
 }
 
 .coffees {
-    background-color: var(--light-blue);
-    display: flex;
-    justify-content: center;
-    flex-flow: column wrap;
-    padding: 2rem;
+  background-color: var(--light-blue);
+  display: flex;
+  justify-content: center;
+  flex-flow: column wrap;
+  padding: 2rem;
 }
 
 .coffee-cards {
-    margin: 0 auto;
-    display: flex;
-    flex-flow: column wrap;
-    padding-top: 2rem;
-    gap: 2rem;
+  margin: 0 auto;
+  display: flex;
+  flex-flow: column wrap;
+  padding-top: 2rem;
+  gap: 2rem;
 }
 
 .card {
-    width: 100%;
-    padding-bottom: 2rem;
+  width: 100%;
+  padding-bottom: 2rem;
 }
 
 .card-img {
-    border-radius: 10px;
-    max-width: 100%;
+  border-radius: 10px;
+  max-width: 100%;
 }
 
 footer {
-    color: var(--white);
-    border-top: 0.25rem solid var(--sunglow);
-    display: flex;
-    justify-content: center;
-    flex-flow: column;
-    align-items: center;
+  color: var(--white);
+  border-top: 0.25rem solid var(--sunglow);
+  display: flex;
+  justify-content: center;
+  flex-flow: column;
+  align-items: center;
 }
 
 @media (min-width: 650px) {
@@ -177,7 +177,7 @@ footer {
   }
   .hero {
     display: flex;
-    flex-flow: row; 
+    flex-flow: row;
     padding: 0;
   }
   .hero-img {
@@ -202,7 +202,6 @@ footer {
   h1 {
     font-size: 2.75rem;
   }
-
 }
 
 @media (min-width: 1000px) {
@@ -213,4 +212,24 @@ footer {
   .card {
     width: 23%;
   }
+}
+
+.inquiry {
+  padding-bottom: 1.5rem;
+}
+
+.inqh2 {
+  font-size: 26px;
+}
+
+.interest-in {
+  padding-bottom: 1rem;
+}
+
+.hide {
+  display: none;
+}
+
+#form2 {
+  padding: 2rem;
 }
